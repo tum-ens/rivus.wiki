@@ -1,0 +1,11 @@
+Welcome to the rivus wiki!
+
+See the [official documentation](http://rivus.readthedocs.io/en/latest/) for reference.
+
+> Note: Until merging a [preview documentation](http://rivus-lnksz.readthedocs.io/en/havasi-playground/index.html) is also available.
+
+Here we collect:
+
+1. Links to noteworthy discussions.
+2. Troubleshooting and their solutions.
+3. General tips regarding tools. (Subjective.)
