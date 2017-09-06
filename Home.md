@@ -6,6 +6,7 @@ See the [official documentation](http://rivus.readthedocs.io/en/latest/) for ref
 
 Here we collect:
 
-1. Links to noteworthy discussions.
+1. Links to [note-worthy discussions](https://github.com/tum-ens/rivus/wiki/Discussion-Collection).
 2. Troubleshooting and their solutions.
 3. General tips regarding tools. (Subjective.)
+
